@@ -28,4 +28,5 @@ I'm passionate about technology, programming, creativity, and continuous learnin
 
 ### Connect With Me
 - LinkedIn: https://www.linkedin.com/in/kinnera-laharika-240952387
+
  *Learning something new every day and building my future one project at a time!*
