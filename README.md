@@ -1,6 +1,6 @@
 # github.com-kinneralaharika3-prog
 
-# Hi, I'm Laharika! 👋
+# Hi, I'm Laharika!
 
 B.Tech Student | Aspiring Software Developer | AI Enthusiast
 
